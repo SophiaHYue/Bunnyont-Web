@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",                // 編譯目標
+    "useDefineForClassFields": true,   // 使用 ESNext class fields
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], // 支援的標準庫
+    "allowJs": false,                  // 不允許 JS 檔案
+    "skipLibCheck": true,              // 跳過類型檢查
+    "esModuleInterop": true,           // 支援 ES 模組互操作
+    "allowSyntheticDefaultImports": true,
+    "strict": true,                    // 開啟嚴格模式
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",                // 模組系統
+    "moduleResolution": "Node",        // 模組解析方式
+    "resolveJsonModule": true,         // 允許 import JSON
+    "isolatedModules": true,           // 確保每個檔案獨立編譯
+    "noEmit": true,                    // 不輸出 JS 檔案
+    "jsx": "react-jsx"                 // 使用 React JSX
+  },
+  "include": ["src"],                  // 包含 src 目錄
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
